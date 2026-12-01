@@ -1,0 +1,22 @@
+{
+  "game": "GTI Club: Corso Italiano",
+  "wikidata": "Q3715391",
+  "original": [
+    {
+      "region": "Japan",
+      "revision": "ver JAB (MAME: gticlub2)"
+    }
+  ],
+  "system": "Arcade",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "GTI Club: Corso Italiano for Wii",
+  "approach": "Konami Viper's PowerPC 603e program statically translated to C; the Voodoo3's colour and alpha combiners compiled into GX TEV stages on the Wii",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. Unpacks MAME's CHD itself on the first start. Wii Remote tilt steering, GameCube controller; the wheel motor as rumble; widescreen; alternate cars.",
+  "tags": ["konami", "racing", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "gticlub2.zip", "in": "release", "format": "zip" }]
+}
